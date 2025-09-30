@@ -49,6 +49,5 @@ The goal was to validate **mandatory fields, email format, password strength, an
 - **Demo App** → [Registration Form Demo](https://demoqa.com/automation-practice-form)  
 
 ---
-
-## 📂 Repository Structure  
+  
 
